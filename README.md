@@ -1,2 +1,3 @@
-# hyper-microservice-d3jb
-Automated issue comment bot repository
+# Hyper Microservice D3Jb
+
+Automated issue comment bot repository.
